@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7f1">
+  <title>Untuk Kamu, di Hari Istimewamu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Navigasi utama">
+      <a class="brand" href="#atas"><span class="brand-mark" aria-hidden="true">♡</span><span>Untuk kamu, selalu</span></a>
+      <div class="nav-links">
+        <a href="#lagu">Lagu kita</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#surat">Surat</a>
+        <a href="#kejutan">Kejutan</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="atas" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="date-pill"><span aria-hidden="true">✦</span> 25 Desember · Hari istimewamu</span>
+        <p class="eyebrow" style="margin-top:24px">Untuk orang favoritku</p>
+        <h1 class="serif" id="hero-title">Selamat ulang tahun, <em>Sayang.</em></h1>
+        <p>Semoga hari ini terasa seperti kamu: hangat, tulus, dan selalu punya alasan untuk tersenyum. Aku sudah menyiapkan beberapa hal kecil untuk kita kenang.</p>
+        <div class="actions">
+          <a class="button" href="#lagu">Mulai dari lagu kita <span aria-hidden="true">↘</span></a>
+          <a class="button secondary" href="#surat">Ada surat untukmu</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi kartu kenangan dengan tulisan hari istimewa">
+        <div class="art-frame"><div class="art-note"><span>hari ini tentang</span><strong>kamu<br>& aku</strong></div></div>
+        <div class="art-sticker" aria-hidden="true">hari<br>paling<br>manis ✦</div>
+        <div class="art-caption">sebuah hari, banyak cerita</div>
+      </div>
+    </section>
+
+    <section class="section" id="lagu" aria-labelledby="music-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">Biar lagunya yang bercerita</p><h2 class="serif" id="music-title">Lagu yang mengingatkanku padamu</h2></div>
+          <p>Tempel tautan lagu, album, atau playlist Spotify. Musiknya akan diputar lewat pemutar resmi Spotify di sini.</p>
+        </div>
+        <div class="music-layout">
+          <div class="music-copy">
+            <h3 class="serif">Putar lagu kita</h3>
+            <p>Ada lagu yang sekali terdengar langsung membawa kita ke satu momen. Semoga yang ini jadi salah satunya.</p>
+            <form class="spotify-form" id="spotify-form">
+              <label for="spotify-url">Tautan lagu atau playlist Spotify</label>
+              <div class="spotify-row">
+                <input id="spotify-url" name="spotify-url" type="url" inputmode="url" placeholder="https://open.spotify.com/track/..." autocomplete="url" required>
+                <button class="button" type="submit">Simpan lagu <span aria-hidden="true">＋</span></button>
+              </div>
+              <p class="hint">Tautan track, album, atau playlist akan disimpan di browser ini.</p>
+              <p class="form-status" id="spotify-status" role="status" aria-live="polite"></p>
+            </form>
+            <div class="saved-songs">
+              <h4>Lagu tersimpan</h4>
+              <ul id="spotify-list" aria-label="Daftar lagu Spotify tersimpan"></ul>
+            </div>
+          </div>
+          <div class="player-slot" id="player-slot" aria-live="polite">
+            <div class="player-placeholder"><span class="music-symbol" aria-hidden="true">♫</span><strong>Masukkan lagu pilihanmu</strong><span>Pemutar Spotify akan muncul di sini.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="galeri" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">Potongan kecil dari cerita kita</p><h2 class="serif" id="gallery-title">Galeri kita</h2></div>
+          <p>Foto-foto sederhana, tapi selalu punya tempat istimewa di kepalaku.</p>
+        </div>
+        <div class="gallery-controls">
+          <label class="button upload-button" for="photo-input"><span aria-hidden="true">＋</span> Tambah foto<input id="photo-input" type="file" accept="image/*" multiple aria-label="Pilih beberapa foto untuk galeri"></label>
+          <button class="button secondary" id="media-folder-button" type="button">Pilih folder media</button>
+          <span class="gallery-count" id="gallery-count" aria-live="polite">Foto tersimpan di browser ini</span>
+        </div>
+        <p class="gallery-status" id="gallery-status" role="status" aria-live="polite">Pilih folder media agar foto juga tersimpan sebagai file di folder proyek.</p>
+        <div class="gallery-grid" id="gallery-grid" aria-live="polite">
+          <div class="photo-card" style="--tilt:-1.3deg"><div class="photo-placeholder"><div><span aria-hidden="true">▧</span>Foto momen pertama kita</div></div><span class="photo-caption">Momen pertama</span></div>
+          <div class="photo-card" style="--tilt:1.1deg"><div class="photo-placeholder"><div><span aria-hidden="true">▧</span>Hari yang bikin kita tertawa</div></div><span class="photo-caption">Hari paling seru</span></div>
+          <div class="photo-card" style="--tilt:-.8deg"><div class="photo-placeholder"><div><span aria-hidden="true">▧</span>Kenangan kecil kesukaanku</div></div><span class="photo-caption">Kenangan favorit</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="surat" aria-labelledby="letter-title">
+      <div class="wrap letter-wrap">
+        <div class="letter-intro">
+          <p class="eyebrow">Ada yang ingin kusampaikan</p>
+          <h2 class="serif" id="letter-title">Satu surat kecil, dari hatiku.</h2>
+          <p>Suratnya kutitipkan di dalam amplop ini. Buka pelan-pelan, ya.</p>
+          <div class="letter-message" id="letter-message" aria-hidden="true">
+            <p>Selamat ulang tahun, Sayang. Terima kasih sudah menjadi tempat paling nyaman untuk pulang, teman untuk tertawa, dan alasan sederhana di balik banyak hari baikku.</p>
+            <p>Semoga semua hal yang sedang kamu usahakan menemukan jalannya. Di usia yang baru ini, semoga kamu selalu dikelilingi cinta, ketenangan, dan hal-hal yang membuatmu merasa cukup.</p>
+            <p>Aku ingin terus mengumpulkan cerita bersamamu, satu hari kecil yang berarti pada satu waktu.</p>
+            <p class="signoff">Dengan seluruh sayangku ♡</p>
+          </div>
+        </div>
+        <div class="envelope-area">
+          <button class="envelope-control" id="envelope-button" type="button" aria-expanded="false" aria-controls="letter-message" aria-label="Buka amplop surat">
+            <span class="envelope"><span class="letter-paper"><strong>Untuk kamu</strong><small>dibuka dengan penuh sayang</small></span><span class="envelope-flap"></span><span class="envelope-seal" aria-hidden="true">♡</span></span>
+            <span class="envelope-label" id="envelope-label">Ketuk amplop untuk membuka</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="surprise-section wrap" id="kejutan" aria-labelledby="surprise-title">
+      <p class="eyebrow">Bukan barang, tapi sesuatu yang ingin kusimpan</p>
+      <div class="section-head">
+        <h2 class="serif" id="surprise-title">Kapsul waktu kecil untuk kita.</h2>
+        <p>Tiga catatan untuk dibaca hari ini, lalu dikenang lagi kapan-kapan.</p>
+      </div>
+      <div class="capsule-tabs" role="tablist" aria-label="Catatan kapsul waktu">
+        <button class="capsule-tab" id="tab-kenangan" type="button" role="tab" aria-selected="true" aria-controls="capsule-note" data-index="0">Kenangan favorit</button>
+        <button class="capsule-tab" id="tab-janji" type="button" role="tab" aria-selected="false" aria-controls="capsule-note" data-index="1">Sebuah janji</button>
+        <button class="capsule-tab" id="tab-kencan" type="button" role="tab" aria-selected="false" aria-controls="capsule-note" data-index="2">Misi kencan</button>
+      </div>
+      <div class="capsule-note" id="capsule-note" role="tabpanel" aria-labelledby="tab-kenangan" tabindex="0">
+        <span class="note-number" id="note-number">01</span>
+        <p id="note-text">Salah satu kenangan favoritku adalah saat kita bisa tertawa lama hanya karena hal kecil. Aku ingin punya lebih banyak hari seperti itu bersamamu.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">Dibuat dengan sepenuh hati <span aria-hidden="true">♥</span> untuk hari istimewamu</footer>
+
+  <dialog class="lightbox" id="photo-lightbox" aria-label="Foto galeri diperbesar">
+    <button class="close-lightbox" id="close-lightbox" type="button" aria-label="Tutup foto">×</button>
+    <figure style="margin:0"><img id="lightbox-image" alt=""><figcaption id="lightbox-caption"></figcaption></figure>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
